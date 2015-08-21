@@ -1,1 +1,1 @@
-MCEdit Filters by [@jgierer12](https://github.com/jgierer12) and @destruc7i0n
+MCEdit Filters by [@jgierer12](https://github.com/jgierer12) and [@destruc7i0n](https://github.com/destruc7i0n)

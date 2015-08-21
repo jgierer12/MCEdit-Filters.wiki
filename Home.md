@@ -1,1 +1,1 @@
-Welcome to the MCEdit-Filters wiki!
+MCEdit Filters by @jgierer12 and @destruc7i0n
